@@ -2,5 +2,6 @@
   <Project Path="BasicArithmetic/BasicArithmetic.csproj" Id="19f73ce6-0b0a-488d-a6f9-3a7ea219cc8a" />
   <Project Path="FirstProgram/FirstProgram.csproj" />
   <Project Path="MathClass/MathClass.csproj" Id="4e54de86-c35c-4ee8-8e47-5271fc6e0c95" />
+  <Project Path="RandomNumbers/RandomNumbers.csproj" Id="fa6eeeac-ed95-45f6-bf2e-ee524f9b2a02" />
   <Project Path="ReceiveInput/ReceiveInput.csproj" />
 </Solution>
