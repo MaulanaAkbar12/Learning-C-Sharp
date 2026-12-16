@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="BasicArithmetic/BasicArithmetic.csproj" Id="19f73ce6-0b0a-488d-a6f9-3a7ea219cc8a" />
   <Project Path="FirstProgram/FirstProgram.csproj" />
+  <Project Path="MathClass/MathClass.csproj" Id="4e54de86-c35c-4ee8-8e47-5271fc6e0c95" />
   <Project Path="ReceiveInput/ReceiveInput.csproj" />
 </Solution>
