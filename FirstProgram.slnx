@@ -9,4 +9,5 @@
   <Project Path="ReceiveInput/ReceiveInput.csproj" />
   <Project Path="SwitchCase/SwitchCase.csproj" Id="51750e2b-9a0f-4f74-aaea-9e8c3a084b30" />
   <Project Path="UsefulMethod/UsefulMethod.csproj" Id="01b4e132-c1c3-44f5-83b9-c5d25efe73f3" />
+  <Project Path="WhileLoop/WhileLoop.csproj" Id="44898134-24f0-4aa6-9a16-cec17adc7e82" />
 </Solution>
