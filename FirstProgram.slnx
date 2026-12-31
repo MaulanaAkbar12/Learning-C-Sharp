@@ -1,6 +1,7 @@
 <Solution>
   <Project Path="BasicArithmetic/BasicArithmetic.csproj" Id="19f73ce6-0b0a-488d-a6f9-3a7ea219cc8a" />
   <Project Path="FirstProgram/FirstProgram.csproj" />
+  <Project Path="ForLoop/ForLoop.csproj" Id="d0006144-0b48-41d6-b85f-5a6c8aee8f5d" />
   <Project Path="Hypotenuse/Hypotenuse.csproj" Id="47e63c37-4f9a-43e8-af0e-97f7bf8eae3e" />
   <Project Path="IfStatement/IfStatement.csproj" Id="f7c7fd87-1168-421f-beea-a860534e27b7" />
   <Project Path="LogicalOperator/LogicalOperator.csproj" Id="5366c5c6-9154-442f-95e1-0e79bec023ad" />
