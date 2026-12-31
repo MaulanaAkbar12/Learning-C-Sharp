@@ -6,5 +6,6 @@
   <Project Path="MathClass/MathClass.csproj" Id="4e54de86-c35c-4ee8-8e47-5271fc6e0c95" />
   <Project Path="RandomNumbers/RandomNumbers.csproj" Id="fa6eeeac-ed95-45f6-bf2e-ee524f9b2a02" />
   <Project Path="ReceiveInput/ReceiveInput.csproj" />
+  <Project Path="SwitchCase/SwitchCase.csproj" Id="51750e2b-9a0f-4f74-aaea-9e8c3a084b30" />
   <Project Path="UsefulMethod/UsefulMethod.csproj" Id="01b4e132-c1c3-44f5-83b9-c5d25efe73f3" />
 </Solution>
