@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="Array/Array.csproj" Id="4bc5ccb6-e13e-4a6d-8313-ff412beb7bb2" />
   <Project Path="BasicArithmetic/BasicArithmetic.csproj" Id="19f73ce6-0b0a-488d-a6f9-3a7ea219cc8a" />
   <Project Path="Calculator/Calculator.csproj" Id="fbaa03c7-1408-451d-897d-873a5f67d48f" />
   <Project Path="FirstProgram/FirstProgram.csproj" />
