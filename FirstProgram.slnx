@@ -9,6 +9,7 @@
   <Project Path="IfStatement/IfStatement.csproj" Id="f7c7fd87-1168-421f-beea-a860534e27b7" />
   <Project Path="LogicalOperator/LogicalOperator.csproj" Id="5366c5c6-9154-442f-95e1-0e79bec023ad" />
   <Project Path="MathClass/MathClass.csproj" Id="4e54de86-c35c-4ee8-8e47-5271fc6e0c95" />
+  <Project Path="Method/Method.csproj" Id="6f68435b-9954-48e5-a560-5dd0017bcb47" />
   <Project Path="NestedLoop/NestedLoop.csproj" Id="9a1bd66d-cf89-46a5-b2ac-36ead5563a75" />
   <Project Path="NumberGuessing/NumberGuessing.csproj" Id="98e9c094-4ba3-49fe-91cd-3973d76a974e" />
   <Project Path="RandomNumbers/RandomNumbers.csproj" Id="fa6eeeac-ed95-45f6-bf2e-ee524f9b2a02" />
