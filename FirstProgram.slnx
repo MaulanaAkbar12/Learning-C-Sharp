@@ -13,6 +13,7 @@
   <Project Path="MathClass/MathClass.csproj" Id="4e54de86-c35c-4ee8-8e47-5271fc6e0c95" />
   <Project Path="Method/Method.csproj" Id="6f68435b-9954-48e5-a560-5dd0017bcb47" />
   <Project Path="MethodOverloading/MethodOverloading.csproj" Id="b991e761-88f9-492d-a045-b0926e447263" />
+  <Project Path="MultiDimensionArray/MultiDimensionArray.csproj" Id="c1b492e1-2044-4cc4-a9db-841e25503981" />
   <Project Path="NestedLoop/NestedLoop.csproj" Id="9a1bd66d-cf89-46a5-b2ac-36ead5563a75" />
   <Project Path="NumberGuessing/NumberGuessing.csproj" Id="98e9c094-4ba3-49fe-91cd-3973d76a974e" />
   <Project Path="ParamsKeywords/ParamsKeywords.csproj" Id="2ba3d310-ef57-4032-a863-10aa96681137" />
@@ -20,6 +21,7 @@
   <Project Path="ReceiveInput/ReceiveInput.csproj" />
   <Project Path="Return/Return.csproj" Id="06602b66-466b-490b-9aeb-55957bd7c5af" />
   <Project Path="RockPaperScissors/RockPaperScissors.csproj" Id="86fe1094-b0fb-4f06-b693-1330d44d2716" />
+  <Project Path="StringInterpolation/StringInterpolation.csproj" Id="586584ad-c1bc-42a2-a2d9-2715e838810b" />
   <Project Path="SwitchCase/SwitchCase.csproj" Id="51750e2b-9a0f-4f74-aaea-9e8c3a084b30" />
   <Project Path="UsefulMethod/UsefulMethod.csproj" Id="01b4e132-c1c3-44f5-83b9-c5d25efe73f3" />
   <Project Path="WhileLoop/WhileLoop.csproj" Id="44898134-24f0-4aa6-9a16-cec17adc7e82" />
