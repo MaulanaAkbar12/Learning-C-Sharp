@@ -11,6 +11,7 @@
   <Project Path="ForLoop/ForLoop.csproj" Id="d0006144-0b48-41d6-b85f-5a6c8aee8f5d" />
   <Project Path="Hypotenuse/Hypotenuse.csproj" Id="47e63c37-4f9a-43e8-af0e-97f7bf8eae3e" />
   <Project Path="IfStatement/IfStatement.csproj" Id="f7c7fd87-1168-421f-beea-a860534e27b7" />
+  <Project Path="Inheritance/Inheritance.csproj" Id="286a24b3-1a08-4c91-ba8a-8638ba21e8b4" />
   <Project Path="LogicalOperator/LogicalOperator.csproj" Id="5366c5c6-9154-442f-95e1-0e79bec023ad" />
   <Project Path="MathClass/MathClass.csproj" Id="4e54de86-c35c-4ee8-8e47-5271fc6e0c95" />
   <Project Path="Method/Method.csproj" Id="6f68435b-9954-48e5-a560-5dd0017bcb47" />
