@@ -2,6 +2,7 @@
   <Project Path="Array/Array.csproj" Id="4bc5ccb6-e13e-4a6d-8313-ff412beb7bb2" />
   <Project Path="BasicArithmetic/BasicArithmetic.csproj" Id="19f73ce6-0b0a-488d-a6f9-3a7ea219cc8a" />
   <Project Path="Calculator/Calculator.csproj" Id="fbaa03c7-1408-451d-897d-873a5f67d48f" />
+  <Project Path="Condotional/Condotional.csproj" Id="d046f81d-01b0-4dfd-89ea-b768002ea2e1" />
   <Project Path="Exception/Exception.csproj" Id="e2d6660f-1f3d-41b4-85fd-7c721a33020b" />
   <Project Path="FirstProgram/FirstProgram.csproj" />
   <Project Path="ForEach/ForEach.csproj" Id="e704ca17-d9f1-4ee7-bf19-d293a59d0480" />
