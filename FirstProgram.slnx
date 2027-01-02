@@ -22,6 +22,7 @@
   <Project Path="NestedLoop/NestedLoop.csproj" Id="9a1bd66d-cf89-46a5-b2ac-36ead5563a75" />
   <Project Path="NumberGuessing/NumberGuessing.csproj" Id="98e9c094-4ba3-49fe-91cd-3973d76a974e" />
   <Project Path="Object/Object.csproj" Id="0b1cae8e-ad90-4130-8038-a00375bc0f0c" />
+  <Project Path="ObjectasArgument/ObjectasArgument.csproj" Id="cfd3a24d-6c05-4908-87a8-1b584ac8cc1e" />
   <Project Path="OvverloadConstruct/OvverloadConstruct.csproj" Id="3e8bf039-4855-4417-945e-fe7cce56e9e3" />
   <Project Path="ParamsKeywords/ParamsKeywords.csproj" Id="2ba3d310-ef57-4032-a863-10aa96681137" />
   <Project Path="RandomNumbers/RandomNumbers.csproj" Id="fa6eeeac-ed95-45f6-bf2e-ee524f9b2a02" />
