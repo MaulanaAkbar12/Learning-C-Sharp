@@ -1,4 +1,4 @@
-﻿// 
+﻿// kita bisa membuat object menjadi argument dengan cara seeprti berikut
 
 namespace ObjectasArgument
 {
@@ -28,7 +28,7 @@ namespace ObjectasArgument
             bike.color = color;
         }
 
-        // kita juga bisa copy value dari sebuha object untu object baru
+        // kita juga bisa copy value dari sebuha object untu object baru. jika ingin return new, ganti void dengan nama datatypenya si object
         public static bike Copy(bike bike)
         {
             return new bike(bike.model, bike.color);

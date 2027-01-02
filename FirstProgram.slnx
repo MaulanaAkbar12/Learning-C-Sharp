@@ -18,6 +18,7 @@
   <Project Path="MathClass/MathClass.csproj" Id="4e54de86-c35c-4ee8-8e47-5271fc6e0c95" />
   <Project Path="Method/Method.csproj" Id="6f68435b-9954-48e5-a560-5dd0017bcb47" />
   <Project Path="MethodOverloading/MethodOverloading.csproj" Id="b991e761-88f9-492d-a045-b0926e447263" />
+  <Project Path="MethodOverriding/MethodOverriding.csproj" Id="366369eb-57d7-4d6c-93f5-6f1ebe2b30c4" />
   <Project Path="MultiDimensionArray/MultiDimensionArray.csproj" Id="c1b492e1-2044-4cc4-a9db-841e25503981" />
   <Project Path="NestedLoop/NestedLoop.csproj" Id="9a1bd66d-cf89-46a5-b2ac-36ead5563a75" />
   <Project Path="NumberGuessing/NumberGuessing.csproj" Id="98e9c094-4ba3-49fe-91cd-3973d76a974e" />
