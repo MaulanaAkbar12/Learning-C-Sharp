@@ -14,6 +14,7 @@
   <Project Path="NumberGuessing/NumberGuessing.csproj" Id="98e9c094-4ba3-49fe-91cd-3973d76a974e" />
   <Project Path="RandomNumbers/RandomNumbers.csproj" Id="fa6eeeac-ed95-45f6-bf2e-ee524f9b2a02" />
   <Project Path="ReceiveInput/ReceiveInput.csproj" />
+  <Project Path="Return/Return.csproj" Id="06602b66-466b-490b-9aeb-55957bd7c5af" />
   <Project Path="RockPaperScissors/RockPaperScissors.csproj" Id="86fe1094-b0fb-4f06-b693-1330d44d2716" />
   <Project Path="SwitchCase/SwitchCase.csproj" Id="51750e2b-9a0f-4f74-aaea-9e8c3a084b30" />
   <Project Path="UsefulMethod/UsefulMethod.csproj" Id="01b4e132-c1c3-44f5-83b9-c5d25efe73f3" />
