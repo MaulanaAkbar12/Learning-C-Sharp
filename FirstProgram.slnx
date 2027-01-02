@@ -26,6 +26,7 @@
   <Project Path="ObjectasArgument/ObjectasArgument.csproj" Id="cfd3a24d-6c05-4908-87a8-1b584ac8cc1e" />
   <Project Path="OvverloadConstruct/OvverloadConstruct.csproj" Id="3e8bf039-4855-4417-945e-fe7cce56e9e3" />
   <Project Path="ParamsKeywords/ParamsKeywords.csproj" Id="2ba3d310-ef57-4032-a863-10aa96681137" />
+  <Project Path="Polymorphism/Polymorphism.csproj" Id="d57978af-ae60-45d9-bf88-35389da5b0ac" />
   <Project Path="RandomNumbers/RandomNumbers.csproj" Id="fa6eeeac-ed95-45f6-bf2e-ee524f9b2a02" />
   <Project Path="ReceiveInput/ReceiveInput.csproj" />
   <Project Path="Return/Return.csproj" Id="06602b66-466b-490b-9aeb-55957bd7c5af" />
@@ -33,6 +34,7 @@
   <Project Path="Static/Static.csproj" Id="825bfd21-d220-40dc-8852-2c38ece8416f" />
   <Project Path="StringInterpolation/StringInterpolation.csproj" Id="586584ad-c1bc-42a2-a2d9-2715e838810b" />
   <Project Path="SwitchCase/SwitchCase.csproj" Id="51750e2b-9a0f-4f74-aaea-9e8c3a084b30" />
+  <Project Path="ToStringMethod/ToStringMethod.csproj" Id="2105ffa0-60ca-4f80-afd7-2bcc3bbe716d" />
   <Project Path="UsefulMethod/UsefulMethod.csproj" Id="01b4e132-c1c3-44f5-83b9-c5d25efe73f3" />
   <Project Path="WhileLoop/WhileLoop.csproj" Id="44898134-24f0-4aa6-9a16-cec17adc7e82" />
 </Solution>
